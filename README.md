@@ -167,7 +167,3 @@ After a session, the result panel offers the framed/composed PNG and each origin
 - Add multiple transparent PNG frame layers. Each layer can cover the whole layout or be fitted to a selected photo holder, then moved or resized on the canvas. Numeric X/Y/width/height controls are also available.
 
 Bulk print sheets are sent through the Windows print dialog at the sheet dimensions you specify. For best print quality, use source layouts with suitable DPI and confirm the paper size in the printer dialog.
-
-## Build the Windows installer locally
-
-On a Windows 10/11 PC, install Node.js LTS (which includes npm), extract the project, and double-click `build-windows.bat` in the project folder. The script installs dependencies and runs `npm run dist:win`. The NSIS installer is written to the `release` folder. An internet connection is required for the first dependency installation.
